@@ -17,15 +17,7 @@
 
 ## Selected work
 
-<a href="https://dosujr.com/project/clasierpub">
-  <img src="https://github.com/ultramynd/ultramynd/raw/716018040128bd6e2cf1859bde5e54b6b42e3773/assets/project-clasier.svg" alt="Clasier Publishing — an author-first publishing website" width="100%" />
-</a>
 
-Designed the author journey and visual direction, then built the site in Next.js. [Case study ↗](https://dosujr.com/project/clasierpub) · [Live site ↗](https://clasier.pub)
-
-<a href="https://dosujr.com/project/lune-platform">
-  <img src="https://github.com/ultramynd/ultramynd/raw/716018040128bd6e2cf1859bde5e54b6b42e3773/assets/project-lune.svg" alt="Lune — waitlist, marketing site, and product interface" width="100%" />
-</a>
 
 Designed and built the waitlist, landing page, and product UI as one connected experience. [Case study ↗](https://dosujr.com/project/lune-platform) · [Live site ↗](https://lunehire.com)
 
