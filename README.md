@@ -1,64 +1,88 @@
-<p align="center">
-  <img src="https://github.com/ultramynd/ultramynd/raw/716018040128bd6e2cf1859bde5e54b6b42e3773/assets/profile-banner.svg" alt="Kojo Festus Dosu — product designer and web developer" width="100%" />
-</p>
+<a href="https://dosujr.com">
+  <img src="assets/banner.jpg" alt="Dosu Jr, product designer and frontend developer" width="100%">
+</a>
 
 <p align="center">
   <a href="https://dosujr.com"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://dosujr.com/project"><b>Case studies</b></a> &nbsp;·&nbsp;
+  <a href="https://dosujr.com/project"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="https://dosujr.com/about"><b>About</b></a> &nbsp;·&nbsp;
   <a href="mailto:ultramynd@gmail.com"><b>Email</b></a>
 </p>
 
-<p align="center">
-  I turn early ideas into clear interfaces and working websites.<br />
-  My background in publishing and visual design shapes how I approach product UX, content, and code.
-</p>
+---
 
-<br />
+### Hey, I'm Dosu.
 
-## Selected work
+I started hustling in 2017, teaching people how to use computers. Curiosity pulled me into design in 2020, and these days I lead Brand & Products at Clasier, a publishing company I care about a lot.
 
+I design things in Figma, then I build them myself in Next.js. Some days that's a brand, some days it's a dashboard, and some days it's me setting up a server by hand because we'd rather own it.
 
+## Things I've made
 
-Designed and built the waitlist, landing page, and product UI as one connected experience. [Case study ↗](https://dosujr.com/project/lune-platform) · [Live site ↗](https://lunehire.com)
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://dosujr.com/project/clasierpub"><img src="assets/work-clasierpub.jpg" alt="Clasier Publishing Website Revamp"></a>
+      <br><b>Clasier</b>
+      <br><sub>Moved our publishing site off WordPress and self-hosted it on Dokploy.</sub>
+    </td>
+    <td width="50%">
+      <a href="https://dosujr.com/project/lune-platform"><img src="assets/work-lune-platform.jpg" alt="Lune hiring platform"></a>
+      <br><b>Lune</b>
+      <br><sub>A hiring platform where you prove skills instead of listing them. I rebuilt the UI from the ground up.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://dosujr.com/project/kleanluxe"><img src="assets/work-kleanluxe.jpg" alt="KleanLuxe website and dashboards"></a>
+      <br><b>KleanLuxe</b>
+      <br><sub>Website, host dashboard and ops console, with my friend Daniel on the backend.</sub>
+    </td>
+    <td>
+      <a href="https://dosujr.com/project/athena-centre"><img src="assets/work-athena-centre.jpg" alt="Athena Centre Website Revamp"></a>
+      <br><b>Athena Centre</b>
+      <br><sub>Headless WordPress behind a Next.js site where authors submit their own work.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://dosujr.com/project/clasify"><img src="assets/work-clasify.jpg" alt="Clasify ebook and audiobook platform"></a>
+      <br><b>Clasify</b>
+      <br><sub>Ebooks and audiobooks. Still cooking.</sub>
+    </td>
+    <td>
+      <a href="https://dosujr.com/project/gopherwoods"><img src="assets/work-gopherwoods.jpg" alt="Gopherwoods brand and website"></a>
+      <br><b>Gopherwoods</b>
+      <br><sub>Brand and website for a real-estate company.</sub>
+    </td>
+  </tr>
+</table>
 
-<a href="https://dosujr.com/project/athena-centre">
-  <img src="https://github.com/ultramynd/ultramynd/raw/716018040128bd6e2cf1859bde5e54b6b42e3773/assets/project-athena.svg" alt="Athena Centre — a headless content platform" width="100%" />
-</a>
+<p align="center"><a href="https://dosujr.com/project">See everything, creative work included ↗</a></p>
 
-Built a custom Next.js front end over WordPress so the team could keep its editorial workflow. [Case study ↗](https://dosujr.com/project/athena-centre) · [Live site ↗](https://athenacentre.org)
+## What I use
 
-<details>
-<summary><b>More work</b></summary>
-<br />
+**Design** &nbsp; `Figma` `Framer` `Photoshop` `Illustrator` `Affinity`<br>
+**Build** &nbsp;&nbsp;&nbsp; `Next.js` `React` `TypeScript` `Tailwind` `WordPress`<br>
+**Ship** &nbsp;&nbsp;&nbsp;&nbsp; `Dokploy` `Docker` `Vercel` `cPanel` `GitHub`
 
-- [Stephen Lazi Akhere, PhD](https://dosujr.com/project/stephen-laziak) — website, publications archive, and embedded audio.
-- [Thrive Network](https://dosujr.com/project/thrive-network) — service-led website for distinct audiences.
-- [Clasier rebrand and campaign](https://dosujr.com/collection/clasier-rebrand) — visual identity and campaign work.
+Claude Code and Codex are my pair programmers. I still check everything against the design before it goes out.
 
-</details>
+## Code you can look at
 
-<br />
+- **[dosujr-portfolio](https://github.com/ultramynd/dosujr-portfolio)**: the site you'd land on at dosujr.com.
+- **[ScribeAI](https://github.com/ultramynd/ai-scribe-tool)**: an AI transcription and documentation app I'm still working on.
 
-## What I work with
-
-**Design** &nbsp; `Figma` `Framer` `Photoshop` `Illustrator`  
-**Build** &nbsp;&nbsp;&nbsp; `Next.js` `React` `WordPress` `HTML/CSS`  
-**Ship** &nbsp;&nbsp;&nbsp;&nbsp; `GitHub` `Vercel` `Dokploy` `cPanel`
-
-I work from requirements and user flows through interface design, implementation, and launch. I use Codex and Claude for prototyping and iteration, then review the result against the real brief and product experience.
-
-## Public code
-
-**[ScribeAI ↗](https://github.com/ultramynd/ai-scribe-tool)** — an AI-assisted transcription and documentation app in progress. Most of my client work is represented by the [case studies on my portfolio](https://dosujr.com/project).
+Most client work lives in private repos, so the case studies on my portfolio tell those stories.
 
 ## Right now
 
-I'm studying **Software Engineering at Miva Open University** while continuing to design and build products across UX, brand, and web. I’m especially interested in work where product decisions and implementation need to move together.
+Studying Software Engineering at Miva Open University, because I like knowing how the things I design actually work. Still designing and building at Clasier, and open to interesting freelance work.
 
-<br />
+<br>
 
 <a href="mailto:ultramynd@gmail.com">
-  <img src="https://github.com/ultramynd/ultramynd/raw/716018040128bd6e2cf1859bde5e54b6b42e3773/assets/contact.svg" alt="Have a project in mind? Email Kojo." width="100%" />
+  <img src="assets/contact.png" alt="Got something that needs making? Say hi. Email me." width="100%">
 </a>
 
 <p align="center">
